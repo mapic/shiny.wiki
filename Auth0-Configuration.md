@@ -1,5 +1,11 @@
 ## Configuring Passwordless Login
 
+### Connections
+You need to add Passwordless connections in Auth0 in order for this to work.
+
+Go to manage.auth0.com -> Connections -> Passwordless, and enable `Email`.
+
+
 ### Login Page
 
 You need to use `Auth0LockPasswordless` login flow for email magic link logins.

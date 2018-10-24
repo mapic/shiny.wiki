@@ -7,7 +7,7 @@
     - Open inbound ports: 80, 22, 2222, 443
     - Open outbound ports: All
 3. Create an Elastic IP and associate it with your newly created instance
-4. Log in to your instance with your SSH keys (created when instance was created)
+4. Log in to your instance with your SSH keys (keys created when instance was created)
 
 ## Install dependencies on your EC2 instance
 

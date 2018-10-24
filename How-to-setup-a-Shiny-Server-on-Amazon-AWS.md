@@ -121,6 +121,28 @@ Then add your Auth0.com credentials to the `config/auth0.env` file. See the [wik
 echo "shiny:YOUR_PASSWORD_HERE:1001:100" > config/sftp.users.conf 
 ```
 
+# Start/stop
+
+## Start Shiny Server
+
+```bash
+# start server
+bash start-shiny.sh
+```
+
+## Show logs
+```bash
+# show logs
+docker-compose logs -f -t
+# (use ctrl-c to exit logs and keep containers running)
+```
+
+## Stop Shiny Server
+```bash
+# stop server
+bash stop-shiny.sh
+```
+
 # Troubleshooting
 
 ## Missing ENV files

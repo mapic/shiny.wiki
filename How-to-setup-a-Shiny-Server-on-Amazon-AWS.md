@@ -68,3 +68,15 @@ Then reboot with `reboot 0`, and log in again.
 1. Go to [Auth0.com](https://auth0.com/) and create an account.
 2. Create a "tenant", eg. `my-shiny-staging`
 3. Create an Application (Regular Web App)
+4. Then in your App, set the following settings:
+    - Token Endpoint Authentication Method: `None`
+    - Allowed Callback URLs: `mydomain.com/callback`
+    - Allowed Web Origins: `mydomain.com`, and the `Domain` listed on top of your App Settings.
+    - Allowed Origins (CORS): same as previous
+    - Allowed Logout URLs: `mydomain.com` or other domain you want to redirect to after logout
+5. The click SAVE CHANGES at the bottom of the page.
+
+
+
+
+

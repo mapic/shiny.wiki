@@ -65,6 +65,6 @@ Then reboot with `reboot 0`, and log in again.
 
 
 ## Create your Auth0.com `tenant`
-1. Go to Auth0.com and create an account.
+1. Go to [Auth0.com](https://auth0.com/) and create an account.
 2. Create a "tenant", eg. `my-shiny-staging`
 3. Create an Application (Regular Web App)

@@ -1,4 +1,4 @@
-## Create an EC2 instance on Amazon AWS
+# Create an EC2 instance on Amazon AWS
 1. Log in to your Amazon AWS console.
 2. Create an EC2 instance:
     - Instance type: `t3.medium` with 2 vCPUs and 4GB RAM. (This is sufficient for a medium-use Shiny Server)
@@ -9,7 +9,7 @@
 3. Create an Elastic IP and associate it with your newly created instance
 4. Log in to your instance with your SSH keys (keys created when instance was created)
 
-## Install dependencies on your EC2 instance
+# Install dependencies on your EC2 instance
 
 Run the following bash script to install dependences, including Docker, to your instance.
 
@@ -64,11 +64,11 @@ apt-get upgrade -y
 Then reboot with `reboot 0`, and log in again.
 
 
-## Configure your Auth0.com tenant
-### Tenant
+# Configure your Auth0.com tenant
+## Tenant
 1. Go to [Auth0.com](https://auth0.com/) and create an account.
 2. Create a "tenant", eg. `my-shiny-staging`
-### Application
+## Application
 3. Create an Application (Regular Web App)
 4. Then in your App, set the following settings:
     - Token Endpoint Authentication Method: `None`
@@ -78,14 +78,34 @@ Then reboot with `reboot 0`, and log in again.
     - Allowed Logout URLs: `mydomain.com` or other domain you want to redirect to after logout
 5. The click SAVE CHANGES at the bottom of the page.
 
-### Connections
+## Connections
 6. Select Connections -> Social, and unselect Google.
 7. Select Connections -> Database, and Disable Signups.
 8. Go to Hosted Pages -> Customize Login Page, and add your logo in the JS if you like.
 
-### Create Users
+## Create Users
 9. Go to Users -> and create your users manually.
 
-### All set!
+## All set!
 10. Your Auth0.com tenant is now ready. You'll paste info from this account into your Auth0 config further down in this manual.
 
+
+# Get mapic/shiny repository
+
+## Download with Git
+```bash
+cd /home/ubuntu/
+git clone https://github.com/mapic/shiny.git
+cd shiny
+```
+
+## Configure
+### NginX
+Replace the `server_name` values with your domain in config/nginx.conf and config/nginx.certbot.conf.
+
+### Auth0
+```bash
+# copy the template 
+cp config/auth0.env.default config/auth0.env
+```
+Then add your Auth0.com credentials to the `config/auth0.env` file. See the [wiki](https://github.com/mapic/shiny/wiki/Auth0-Configuration) for more information on Auth0 settings.

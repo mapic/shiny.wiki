@@ -6,6 +6,8 @@
 5. [Start/stop](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#startstop)
 6. [Troubleshooting](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#troubleshooting)
 
+----
+
 # Create an EC2 instance on Amazon AWS
 1. Log in to your Amazon AWS console.
 2. Create an EC2 instance:

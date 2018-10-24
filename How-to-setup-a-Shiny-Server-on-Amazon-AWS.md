@@ -86,4 +86,6 @@ Then reboot with `reboot 0`, and log in again.
 ### Create Users
 9. Go to Users -> and create your users manually.
 
+### All set!
+10. Your Auth0.com tenant is now ready. You'll paste info from this account into your Auth0 config further down in this manual.
 

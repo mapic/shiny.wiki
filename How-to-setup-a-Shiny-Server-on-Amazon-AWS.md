@@ -64,9 +64,11 @@ apt-get upgrade -y
 Then reboot with `reboot 0`, and log in again.
 
 
-## Create your Auth0.com `tenant`
+## Configure your Auth0.com tenant
+### Tenant
 1. Go to [Auth0.com](https://auth0.com/) and create an account.
 2. Create a "tenant", eg. `my-shiny-staging`
+### Application
 3. Create an Application (Regular Web App)
 4. Then in your App, set the following settings:
     - Token Endpoint Authentication Method: `None`
@@ -76,7 +78,12 @@ Then reboot with `reboot 0`, and log in again.
     - Allowed Logout URLs: `mydomain.com` or other domain you want to redirect to after logout
 5. The click SAVE CHANGES at the bottom of the page.
 
+### Connections
+6. Select Connections -> Social, and unselect Google.
+7. Select Connections -> Database, and Disable Signups.
+8. Go to Hosted Pages -> Customize Login Page, and add your logo in the JS if you like.
 
-
+### Create Users
+9. Go to Users -> and create your users manually.
 
 

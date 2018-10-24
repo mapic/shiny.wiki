@@ -4,7 +4,8 @@
 3. [Configure Auth0.com](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#configure-your-auth0com-tenant)
 4. [Install Shiny Server](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#install-mapicshiny-repository)
 5. [Start/stop](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#startstop)
-6. [Troubleshooting](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#troubleshooting)
+6. [Upload data with SFTP](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#upload-data-with-sftp)
+7. [Troubleshooting](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#troubleshooting)
 
 ----
 

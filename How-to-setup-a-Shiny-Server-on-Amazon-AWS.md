@@ -113,3 +113,9 @@ Then add your Auth0.com credentials to the `config/auth0.env` file. See the [wik
 
 ### Shiny Server
 Optionally edit the `config/shiny-server.conf`. Defaults will work. See the [offical documentation](http://docs.rstudio.com/shiny-server/#configuration-settings) for details on configuration settings.
+
+### SFTP
+```bash
+# create config file with user/pass
+echo "shiny:YOUR_PASSWORD_HERE:1001:100" > config/sftp.users.conf 
+```

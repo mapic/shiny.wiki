@@ -26,14 +26,11 @@ Run the following bash script to install dependences, including Docker, to your 
 ```bash
 #!/bin/bash
 
-# run as sudo
-sudo -s
-
 # update package list
-apt-get update -y
+sudo apt-get update -y
 
 # get dependencies
-apt-get install -y fish htop wget git nano \
+sudo apt-get install -y fish htop wget git nano \
     apt-transport-https \
     ca-certificates \
     curl \
@@ -43,16 +40,16 @@ apt-get install -y fish htop wget git nano \
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 
 # add repo
-add-apt-repository \
+sudo add-apt-repository \
    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
    $(lsb_release -cs) \
    stable"
 
 # get latest package list
-apt-get update -y
+sudo apt-get update -y
 
 # install docker
-apt-get install -y docker-ce
+sudo apt-get install -y docker-ce
 
 # ensure docker is installed
 docker --version
@@ -61,13 +58,13 @@ docker --version
 curl -L "https://github.com/docker/compose/releases/download/1.22.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 
 # make executable
-chmod +x /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
 
 # ensure installed
 docker-compose --version
 
 # upgrade all upgradable packages
-apt-get upgrade -y
+sudo apt-get upgrade -y
 
 ```
 

@@ -112,7 +112,8 @@ cp config/auth0.env.default config/auth0.env
 Then add your Auth0.com credentials to the `config/auth0.env` file. See the [wiki](https://github.com/mapic/shiny/wiki/Auth0-Configuration) for more information on Auth0 settings.
 
 ### Shiny Server
-Optionally edit the `config/shiny-server.conf`. Defaults will work. See the [offical documentation](http://docs.rstudio.com/shiny-server/#configuration-settings) for details on configuration settings.
+1. `cp config/shiny.env.default config/shiny.env` (Then add info if PRO only.)
+2. Optionally edit the `config/shiny-server.conf`. Defaults will work. See the [offical documentation](http://docs.rstudio.com/shiny-server/#configuration-settings) for details on configuration settings.
 
 ### SFTP
 ```bash

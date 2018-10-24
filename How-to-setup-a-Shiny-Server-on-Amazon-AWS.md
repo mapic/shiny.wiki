@@ -120,3 +120,11 @@ Then add your Auth0.com credentials to the `config/auth0.env` file. See the [wik
 # create config file with user/pass
 echo "shiny:YOUR_PASSWORD_HERE:1001:100" > config/sftp.users.conf 
 ```
+
+# Troubleshooting
+
+## Missing ENV files
+Ensure the `env_files` listed in `docker-compose.yml` are actually available in the `config/` folder.
+
+## ERROR: for sftp  Cannot start service sftp: OCI runtime create failed
+This is possibly due to missing `config/sftp.users.conf` file on first run, which caused the SFTP image to create wrong upload folder. If you get this on a fresh install and don't mind deleting containers, a quick fix is to simply delete all containers and volumes related to Shiny, then ensure the config file is present, and start the whole thing again.

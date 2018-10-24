@@ -161,7 +161,7 @@ Use an SFTP program like Cyberduck, and connect with the following credentials:
 Server: `mydomain.com`  
 Username: `shiny`  
 Password: `my-password` (from sftp.users.conf file above)  
-Port: 2222 
+Port: `2222`
 
 # Troubleshooting
 

@@ -161,3 +161,9 @@ Ensure the `env_files` listed in `docker-compose.yml` are actually available in
 
 ## ERROR: for sftp  Cannot start service sftp: OCI runtime create failed
 This is possibly due to missing `config/sftp.users.conf` file on first run, which caused the SFTP image to create wrong upload folder. If you get this on a fresh install and don't mind deleting containers, a quick fix is to simply delete all containers and volumes related to Shiny, then ensure the config file is present, and start the whole thing again.
+
+## Not allowed to write to /upload/ with SFTP
+Possibly due to wrong owner of /upload/ folder. On a running Shiny Docker server, try:
+```bash
+docker exec -it shiny_shiny_1 chown 1001:www-data /srv/shiny-server/apps
+```

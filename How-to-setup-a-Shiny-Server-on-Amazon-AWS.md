@@ -1,3 +1,11 @@
+# Contents
+1. [Create an EC2 instance on AWS](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#create-an-ec2-instance-on-amazon-aws)
+2. [Install dependencies](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#install-dependencies-on-your-ec2-instance)
+3. [Configure Auth0.com](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#configure-your-auth0com-tenant)
+4. [Install Shiny Server](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#install-mapicshiny-repository)
+5. [Start/stop](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#startstop)
+6. [Troubleshooting](https://github.com/mapic/shiny/wiki/How-to-setup-a-Shiny-Server-on-Amazon-AWS#troubleshooting)
+
 # Create an EC2 instance on Amazon AWS
 1. Log in to your Amazon AWS console.
 2. Create an EC2 instance:

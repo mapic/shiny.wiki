@@ -90,7 +90,7 @@ Then reboot with `reboot 0`, and log in again.
 10. Your Auth0.com tenant is now ready. You'll paste info from this account into your Auth0 config further down in this manual.
 
 
-# Get mapic/shiny repository
+# Install `mapic/shiny` repository
 
 ## Download with Git
 ```bash
@@ -101,7 +101,8 @@ cd shiny
 
 ## Configure
 ### NginX
-Replace the `server_name` values with your domain in config/nginx.conf and config/nginx.certbot.conf.
+1. Replace the `server_name` values with your domain in config/nginx.conf and config/nginx.certbot.conf. 
+2. Replace the variables in the `config/nginx.env` file with your Let's Encrypt details.
 
 ### Auth0
 ```bash

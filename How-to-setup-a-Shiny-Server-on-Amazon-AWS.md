@@ -128,6 +128,10 @@ Then add your Auth0.com credentials to the `config/auth0.env` file. See the [wik
 echo "shiny:YOUR_PASSWORD_HERE:1001:100" > config/sftp.users.conf 
 ```
 
+### Docker
+Create our named Docker network:
+`docker network create shiny-network`
+
 # Start/stop
 
 ## Start Shiny Server

@@ -56,6 +56,9 @@ chmod +x /usr/local/bin/docker-compose
 # ensure installed
 docker-compose --version
 
+# upgrade all upgradable packages
+apt-get upgrade -y
+
 ```
 
 Then reboot with `reboot 0`, and log in again.

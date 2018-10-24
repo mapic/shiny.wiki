@@ -9,3 +9,54 @@
 3. Create an Elastic IP and associate it with your newly created instance
 4. Log in to your instance with your SSH keys (created when instance was created)
 
+## Install dependencies on your EC2 instance
+
+Run the following bash script to install dependences, including Docker, to your instance.
+
+```bash
+#!/bin/bash
+
+# run as sudo
+sudo -s
+
+# update package list
+apt-get update -y
+
+# get dependencies
+apt-get install -y fish htop wget git nano \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    software-properties-common
+
+# get keys
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+# add repo
+add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"
+
+# get latest package list
+apt-get update -y
+
+# install docker
+apt-get install -y docker-ce
+
+# ensure docker is installed
+docker --version
+
+# download docker compose
+curl -L "https://github.com/docker/compose/releases/download/1.22.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+# make executable
+chmod +x /usr/local/bin/docker-compose
+
+# ensure installed
+docker-compose --version
+
+```
+
+Then reboot with `reboot 0`, and log in again.
+

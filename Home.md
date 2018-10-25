@@ -1,1 +1,1 @@
-Welcome to the shiny wiki!
+# Shiny Server

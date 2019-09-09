@@ -49,7 +49,7 @@ margin: 0 auto;
 
 
 
-### Spørsmål å tenke igjennom
+### Verdt å vurdere
 1. Hvor ofte vil appene oppdateres, og hvor omfattende vil endringene være?
 2. Hvor ofte vil nye apper publiseres?
 3. Hvor kompliserte er appene?

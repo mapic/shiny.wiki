@@ -3,16 +3,32 @@
 RStudio in Production workshop: https://kellobri.github.io/shiny-prod-book/course-intro.html#workshop-objectives
 
 
-## Spørsmål til vurdering
+### Spørsmål å tenke igjennom
 1. Hvor ofte vil appene oppdateres, og hvor omfattende vil endringene være?
 2. Hvor ofte vil nye apper publiseres?
 3. Hvor kompliserte er appene?
 4. Hvor kommer dataen fra, og vil denne endres mye? 
 
-## Vurdering av produksjon, om app er klar
-- tester
-- ytelse (profilering)
+## Hva betyr produksjonsklar?
+### 1. Tester
+- [`shinytest`](https://resources.rstudio.com/rstudio-blog/shinytest-automated-testing-for-shiny-apps)
+- sammenlikne snapshots (GUI)
+- sammenlikne verdier (data/utregninger)
+
+### 2. Ytelse
+- profilering
+- `profvis`
+- finne ut hvordan appen kan gjøres raskere
+
+### 3. Package miljø
 - packages (frozen)
+- sørge for at miljøet er likt
+- samme versjoner av alle pakker
+- hvis pakkeversjoner oppdateres, så må også dette testes
+
+#### 4. Datatilgang
+- 
+
 - data tilgang
 - skalering (mange brukere)
 - monitorering
@@ -39,3 +55,4 @@ margin: 0 auto;
 - https://community.rstudio.com/t/creating-an-azure-pipelines-yml-for-azure-devops-testing-packages-shiny-scripts/32471
 - [DevOps Workflow](https://docs.microsoft.com/en-us/dotnet/architecture/containerized-lifecycle/docker-devops-workflow/docker-application-outer-loop-devops-workflow)
 - https://kellobri.github.io/shiny-prod-book/application-testing-shinytest.html
+- https://github.com/rstudio/webinars/blob/master/48-shinytest/shinytest.pdf

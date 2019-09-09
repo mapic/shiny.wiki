@@ -12,7 +12,7 @@ RStudio in Production workshop: https://kellobri.github.io/shiny-prod-book/cours
 ### 2. Ytelse
 - profilering
 - `profvis`
-- finne ut hvordan appen kan gjøres raskere
+- optimalisere app
 
 ### 3. Package miljø
 - packages (frozen)
@@ -21,13 +21,10 @@ RStudio in Production workshop: https://kellobri.github.io/shiny-prod-book/cours
 - løses med Docker
 - hvis pakkeversjoner oppdateres, så må også dette testes (Docker container)
 
-#### 4. Datatilgang
-- 
 
-- data tilgang
-- skalering (mange brukere)
-- monitorering
-- brukervennlig design (css regler, etc.)
+### 4. Brukervennlig design 
+- css regler, etc.
+- eksempel:
 ```css 
 width: 50%;
 text-align: left;
@@ -35,14 +32,18 @@ margin: 0 auto;
 ```
 <img width="817" alt="Screen Shot 2019-09-09 at 20 07 56" src="https://user-images.githubusercontent.com/2197944/64555410-8c310780-d33d-11e9-8166-494772c2a939.png">
 
+### 5. Monitorering
+- logging av brukere
 
-# Anbefalt arbeidsflyt
+
+# Anbefalt CI/CD arbeidsflyt
 - Fytte alt til Azure (devops, server VMs)
 - Pushe R app kode med Git istedet for SFTP. 
-- Når kode pushes, så kjører vi tester
+- Når kode pushes, så kjører vi automatiske tester
+- Generelt oppsett:
 <img width="770" alt="Screen Shot 2019-09-09 at 19 59 20" src="https://user-images.githubusercontent.com/2197944/64554760-54759000-d33c-11e9-9d40-994bf70bd2b2.png">
 
-- Når testene er OK, så kan vi legge over koden til `STAGING` og `PROD` servere
+- Når testene er OK, så kan vi legge koden over til `STAGING` og `PROD` servere
 <img width="674" alt="Screen Shot 2019-09-09 at 20 00 21" src="https://user-images.githubusercontent.com/2197944/64554858-796a0300-d33c-11e9-8880-a3f98c0e20ac.png">
 
 

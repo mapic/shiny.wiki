@@ -11,7 +11,7 @@ RStudio in Production workshop: https://kellobri.github.io/shiny-prod-book/cours
 
 ### Vurdering av produksjon, om app er klar
 - tester
-- ytelse
+- ytelse (profilering)
 - packages (frozen)
 - data tilgang
 - skalering (mange brukere)
@@ -23,7 +23,5 @@ text-align: left;
 margin: 0 auto;
 ```
 
-
-## Områder
-- Testing
-- Profiling (ytelse)
+## Anbefalt arbeidsflyt
+https://docs.microsoft.com/en-us/dotnet/architecture/containerized-lifecycle/docker-devops-workflow/docker-application-outer-loop-devops-workflow

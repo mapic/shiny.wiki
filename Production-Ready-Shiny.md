@@ -24,7 +24,8 @@ RStudio in Production workshop: https://kellobri.github.io/shiny-prod-book/cours
 - packages (frozen)
 - sørge for at miljøet er likt
 - samme versjoner av alle pakker
-- hvis pakkeversjoner oppdateres, så må også dette testes
+- løses med Docker
+- hvis pakkeversjoner oppdateres, så må også dette testes (Docker container)
 
 #### 4. Datatilgang
 - 

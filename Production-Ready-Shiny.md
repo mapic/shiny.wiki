@@ -3,12 +3,6 @@
 RStudio in Production workshop: https://kellobri.github.io/shiny-prod-book/course-intro.html#workshop-objectives
 
 
-### Spørsmål å tenke igjennom
-1. Hvor ofte vil appene oppdateres, og hvor omfattende vil endringene være?
-2. Hvor ofte vil nye apper publiseres?
-3. Hvor kompliserte er appene?
-4. Hvor kommer dataen fra, og vil denne endres mye? 
-
 ## Hva betyr produksjonsklar?
 ### 1. Tester
 - [`shinytest`](https://resources.rstudio.com/rstudio-blog/shinytest-automated-testing-for-shiny-apps)
@@ -51,6 +45,13 @@ margin: 0 auto;
 - Når testene er OK, så kan vi legge over koden til `STAGING` og `PROD` servere
 <img width="674" alt="Screen Shot 2019-09-09 at 20 00 21" src="https://user-images.githubusercontent.com/2197944/64554858-796a0300-d33c-11e9-8880-a3f98c0e20ac.png">
 
+
+
+### Spørsmål å tenke igjennom
+1. Hvor ofte vil appene oppdateres, og hvor omfattende vil endringene være?
+2. Hvor ofte vil nye apper publiseres?
+3. Hvor kompliserte er appene?
+4. Hvor kommer dataen fra, og vil denne endres mye? 
 
 ### Referanser
 - https://community.rstudio.com/t/creating-an-azure-pipelines-yml-for-azure-devops-testing-packages-shiny-scripts/32471

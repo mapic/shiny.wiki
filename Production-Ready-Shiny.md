@@ -24,6 +24,7 @@ RStudio in Production workshop: https://kellobri.github.io/shiny-prod-book/cours
 
 ### 4. Brukervennlig design 
 - css regler, etc.
+- vi kan lage standardiserte maler for designuttrykk
 - eksempel:
 ```css 
 width: 50%;

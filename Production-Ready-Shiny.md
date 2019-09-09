@@ -18,8 +18,8 @@ RStudio in Production workshop: https://kellobri.github.io/shiny-prod-book/cours
 - packages (frozen)
 - sørge for at miljøet er likt
 - samme versjoner av alle pakker
-- løses med Docker
-- hvis pakkeversjoner oppdateres, så må også dette testes (Docker container)
+- løses med Docker, eventuelt K8 i Azure
+- hvis pakkeversjoner oppdateres, så må også dette testes (i container)
 
 
 ### 4. Brukervennlig design 

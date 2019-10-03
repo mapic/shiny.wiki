@@ -1,0 +1,1 @@
+Please see the Shiny Server Docker Image [wiki](https://github.com/mapic/shiny-server.docker/wiki)

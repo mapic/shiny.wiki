@@ -31,7 +31,6 @@ width: 50%;
 text-align: left;
 margin: 0 auto;
 ```
-<img width="817" alt="Screen Shot 2019-09-09 at 20 07 56" src="https://user-images.githubusercontent.com/2197944/64555410-8c310780-d33d-11e9-8166-494772c2a939.png">
 
 ### 5. Monitorering
 - logging av brukere
